@@ -142,6 +142,23 @@ const blogPosts = [
             <br/>
             <p><strong>Pull Request:</strong> <a href="https://gitlab.com/news-flash/news_flash_gtk/-/merge_requests/257" target="_blank" rel="noreferrer noopener" class="text-blue-600 hover:underline">!257</a></p>
         `
+    },
+    {
+        id: 5,
+        date: "Sep 1, 2026",
+        title: "Modernizing Python Code in Mozilla Build System",
+        image: "/images/firefox.svg",
+        content: `
+            <p>I recently contributed to the <strong>Mozilla Firefox</strong> build system by updating its Python infrastructure to use modern Python features.</p>
+            <br/>
+            <p>The Firefox build system heavily relies on Python scripts to manage its build configurations, generate source files, and process dependencies. While working on these scripts, I noticed several areas where the codebase could be modernized, specifically addressing Ruff linting warnings like <code>UP031</code> and <code>PLW2901</code>.</p>
+            <br/>
+            <p>My patch replaced outdated percent-style string formatting (<code>%s</code>) with Python's more readable and efficient f-strings. Additionally, I resolved issues where loop variables were unintentionally being overwritten, which could lead to subtle bugs in the build process.</p>
+            <br/>
+            <p>This cleanup not only improves the overall code quality and readability of the build system but also ensures it adheres to modern Python best practices.</p>
+            <br/>
+            <p><strong>Phabricator Revision:</strong> <a href="https://phabricator.services.mozilla.com/D322635" target="_blank" rel="noreferrer noopener" class="text-blue-600 hover:underline">D322635</a></p>
+        `
     }
 ];
 
@@ -380,7 +397,7 @@ const WORK_LOCATION = {
                     description: [
                         "A collection of my open-source contributions.",
                         "I am actively contributing to popular open-source projects, focusing on adding new features, fixing bugs, and improving performance.",
-                        "Here are some of my accepted pull requests across various repositories like GNOME Nautilus, Next.js, Graphify, and Newsflash.",
+                        "Here are some of my accepted pull requests across various repositories like Mozilla Firefox, GNOME Nautilus, Next.js, Graphify, and Newsflash.",
                     ],
                 },
                 {
@@ -428,6 +445,25 @@ const WORK_LOCATION = {
                                 },
                             ],
                         },
+                    ],
+                },
+                {
+                    id: 10,
+                    name: "Mozilla",
+                    icon: "/images/mozilla.svg",
+                    kind: "folder",
+                    position: "top-64 left-10",
+                    windowPosition: "top-[40vh] left-20",
+                    children: [
+                        {
+                            id: 1,
+                            name: "D322635",
+                            icon: "/images/firefox.svg",
+                            kind: "file",
+                            fileType: "url",
+                            href: "https://phabricator.services.mozilla.com/D322635",
+                            position: "top-5 left-10",
+                        }
                     ],
                 },
                 {
